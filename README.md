@@ -2,6 +2,8 @@
 
 Link Google Sites: https://sites.google.com/cesar.school/validiacesar/in%C3%ADcio
 
-Link CRUD: 
+Link CRUD: https://github.com/davilucasac/Projeto-da-Faculdade---VALID.IA
 
 Apresentação: Baixar o arquivo valid_ia_APRESENTAÇÃO.html em /main e abrir o arquivo HTML.
+
+Extensão: Arquivos .RAR em /main. Necessário baixar e dar upload no chrome extensions como desenvolvedor.
