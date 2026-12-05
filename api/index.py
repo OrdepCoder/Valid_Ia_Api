@@ -233,3 +233,16 @@ async def validar(e: Entrada, authorization: str | None = Header(None)):
             "aviso": "Este resultado mostra onde o tema aparece em fontes. Não prova que o texto é verdadeiro: confira os links.",
             "checagens": checagens, "fontes": fontes[:5], "termos_busca": termos,
             "modulos": modulos, "avisos": avisos}
+
+
+# --- Compatibilidade com o roteamento do Vercel ---------------------------
+# Dependendo de como o Vercel entrega a requisição, o caminho original pode
+# chegar diferente (ex.: "/" ou "/api/index"). Aqui normalizamos pelo método.
+@app.middleware("http")
+async def normalizar_caminho(request, call_next):
+    p = request.scope.get("path", "/").rstrip("/") or "/"
+    if p not in ("/api", "/api/validar", "/docs", "/openapi.json"):
+        destino = "/api/validar" if request.method == "POST" else "/api"
+        request.scope["path"] = destino
+        request.scope["raw_path"] = destino.encode()
+    return await call_next(request)
