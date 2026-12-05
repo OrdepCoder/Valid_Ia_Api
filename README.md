@@ -6,4 +6,4 @@ Link CRUD: https://github.com/davilucasac/Projeto-da-Faculdade---VALID.IA
 
 Apresentação: Baixar o arquivo valid_ia_APRESENTAÇÃO.html em /main e abrir o arquivo HTML.
 
-Extensão: Arquivos .RAR em /main. Necessário baixar e dar upload no chrome extensions como desenvolvedor.
+Extensão: Arquivo EXTENSÃO_VALID_IA.RAR em /main. Necessário baixar e dar upload no chrome extensions como desenvolvedor.
