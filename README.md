@@ -8,4 +8,4 @@ Apresentação: Baixar o arquivo valid_ia_APRESENTAÇÃO.html em /main e abrir o
 
 Extensão: Arquivo EXTENSÃO_VALID_IA.RAR em /main. Necessário baixar e dar upload no chrome extensions como desenvolvedor.
 
-API: Em /API está o arquivo em .py do funcionamento da API.
+API: Arquivo index.py dentro de /main/api para funcionamento da API.
